@@ -40,7 +40,7 @@ Discover the relevant tools available through Rideau. Read legislative records, 
 
 Follow the strongest leads, investigate contradictions and distinguish proposals, announcements, enacted measures and implementation. Attribute positions to the people or organizations that expressed them. Treat witness recommendations as recommendations, not government commitments.
 
-An issue map should identify the decision, responsible institutions, relevant actors, their evidenced positions and next decision points. Explain inferred relationships as analysis. Use host web research to fill important gaps when available, without presenting outside evidence as Rideau coverage.
+An issue map should identify the decision, responsible institutions, relevant actors, their evidenced positions and next decision points. Explain inferred relationships as analysis. Use host web research to fill important gaps when available, without presenting outside evidence as Rideau's own evidence.
 
 ## Finish the answer
 
@@ -50,9 +50,9 @@ Stop when the question is answered to the requested depth or remaining gaps are 
 
 ## House rules
 
-Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a campaign workspace request lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
+Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a request to build or continue a Playbook lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
 
-Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish missing coverage, failed reads and no matches.
+Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish information that is not collected, a search that failed and a search with no matches.
 
 Use all supported jurisdictions unless the user explicitly narrows them. Inspect current tool schemas and available capabilities before calling tools; do not invent tools, filters, access or results. Bound searches to the requested question and report material truncation.
 

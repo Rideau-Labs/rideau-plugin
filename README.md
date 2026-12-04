@@ -6,7 +6,7 @@ Rideau is one knowledge graph over what government **says** (Hansard and committ
 proceedings, ahead of the official record), who is **lobbying** whom (the federal
 Registry of Lobbyists), what government **buys** (federal and provincial procurement),
 and what the **press** reports. This plugin connects your assistant to it and adds the
-13 government-relations workflows the platform ships as skills.
+13 government-relations workflows Rideau ships as skills.
 
 ## Home screen
 
@@ -20,7 +20,7 @@ the skills and ordinary MCP tools. Chat handoff and scheduling depend on the hos
 
 | | |
 |---|---|
-| **One MCP server** | `https://mcp.rideaulabs.com/mcp`: search, look up, watch, and read the corpora |
+| **One MCP server** | `https://mcp.rideaulabs.com/mcp`: search, look up, watch, and read Parliament, lobbying, procurement and the media |
 | **13 skills** | the workflows below, each a procedure rather than a description |
 
 | Skill | What it does |
@@ -72,8 +72,8 @@ plugin grants no access on its own: every account is authorised at the server.
 
 ## Access
 
-Rideau is a commercial service. An account is required, and what you can reach is
-granted per corpus. Talk to us at [rideaulabs.com](https://rideaulabs.com).
+Rideau is a commercial service. An account is required, and what you can reach
+depends on your licence. Talk to us at [rideaulabs.com](https://rideaulabs.com).
 
 ## Licence
 

@@ -30,7 +30,7 @@ Answer the buying, supplier or opportunity question using the correct procuremen
 
 ## Choose the available path
 
-Accept keywords, notice/reference, buyer, supplier or capability description. Do not require bidder intake for a direct search. Include all jurisdictions unless narrowed, while reporting actual corpus coverage.
+Accept keywords, notice/reference, buyer, supplier or capability description. Do not require bidder intake for a direct search. Include all jurisdictions unless narrowed, and say plainly where a jurisdiction is not collected.
 
 Discover the current schemas for relevant tools. The reviewed paths include `tender_search_tenders()`, `tender_get_tender()`, `tender_search_awards()`, `tender_buyer_profile()`, `tender_vendor_profile()` and `tender_expiring_contracts()`. Use only supported filters. Explain when the requested geography, date or value constraint cannot be applied reliably.
 
@@ -46,15 +46,15 @@ For opportunity matching, use the supplied capabilities and constraints to expla
 
 ## Deliver
 
-For searches, give a concise table of title/reference, buyer, supplier where applicable, recorded value/currency, status, relevant dates, jurisdiction and source. Note truncation or coverage limits that affect conclusions. For buyer or supplier questions, synthesize the pattern with supporting records.
+For searches, give a concise table of title/reference, buyer, supplier where applicable, recorded value/currency, status, relevant dates, jurisdiction and source. Say plainly when results were cut short or a jurisdiction is not collected, where that affects conclusions. For buyer or supplier questions, synthesize the pattern with supporting records.
 
 If tender assessment is requested, first establish readable solicitation, amendments, annexes and bidder evidence. Produce a cited requirements/evaluation matrix and reasoned assessment; label missing-document results as partial. Do not claim complete bid assembly or submit anything to a portal.
 
 ## House rules
 
-Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a campaign workspace request lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
+Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a request to build or continue a Playbook lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
 
-Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish missing coverage, failed reads and no matches.
+Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish information that is not collected, a search that failed and a search with no matches.
 
 Use all supported jurisdictions unless the user explicitly narrows them. Inspect current tool schemas and available capabilities before calling tools; do not invent tools, filters, access or results. Bound searches to the requested question and report material truncation.
 

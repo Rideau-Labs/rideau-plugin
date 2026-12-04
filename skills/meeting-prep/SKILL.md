@@ -30,7 +30,7 @@ Prepare a practical brief that helps the user achieve a stated meeting objective
 
 ## Establish the meeting
 
-Resolve the person or office, purpose and available date/context. Use the selected Project or Playbook when relevant. If the desired outcome is missing, ask what the user hopes the meeting will accomplish; do not require a full campaign intake.
+Resolve the person or office, purpose and available date/context. Use the selected Project or Playbook when relevant. If the desired outcome is missing, ask what the user hopes the meeting will accomplish; do not require a full intake.
 
 For a simple contact lookup, use the people-search procedure without generating a meeting brief. For an appearance before a committee, use committee preparation.
 
@@ -52,9 +52,9 @@ A request for a saved meeting document can use supported writing tools and their
 
 ## House rules
 
-Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a campaign workspace request lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
+Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a request to build or continue a Playbook lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
 
-Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish missing coverage, failed reads and no matches.
+Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish information that is not collected, a search that failed and a search with no matches.
 
 Use all supported jurisdictions unless the user explicitly narrows them. Inspect current tool schemas and available capabilities before calling tools; do not invent tools, filters, access or results. Bound searches to the requested question and report material truncation.
 

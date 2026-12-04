@@ -1,6 +1,6 @@
 ---
 name: projects-and-alerts
-description: "Find and organize saved Rideau Projects (a client, issue or campaign the user works on, often called a file, folder, matter or dossier) and their evidence, or create and change supported watches and alert settings. Use for account curation and monitoring actions; catch-up briefings use Brief me."
+description: "Find and organize saved Rideau Projects (a client, issue or cause the user works on, often called a file, folder, matter or dossier) and their evidence, or create and change supported watches and alert settings. Use for account curation and monitoring actions; catch-up briefings use Brief me."
 metadata:
   rideau-source-prompt: projects_and_alerts
   rideau-generator: scripts/generate_plugin_skills.py
@@ -40,7 +40,7 @@ Read enough of the target Project and source item to identify what should be sav
 
 ## Configure monitoring
 
-Resolve the intended bill, person, organization or other supported subject. Preserve explicit jurisdiction and query constraints; include all jurisdictions unless narrowed. Explain actual coverage when it affects the request. Never widen watched search terms silently to obtain matches.
+Resolve the intended bill, person, organization or other supported subject. Preserve explicit jurisdiction and query constraints; include all jurisdictions unless narrowed. Say plainly when a jurisdiction is not followed and that affects the request. Never widen watched search terms silently to obtain matches.
 
 Carry out supported start, change, pause, resume or stop operations within the user's instruction. Honour existing tool confirmation requirements without inventing extra approval steps. A request to summarize changes alone authorizes no monitoring mutation.
 
@@ -52,9 +52,9 @@ Report inaccessible records as inaccessible, not empty. If an operation is unsup
 
 ## House rules
 
-Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a campaign workspace request lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
+Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a request to build or continue a Playbook lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
 
-Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish missing coverage, failed reads and no matches.
+Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish information that is not collected, a search that failed and a search with no matches.
 
 Use all supported jurisdictions unless the user explicitly narrows them. Inspect current tool schemas and available capabilities before calling tools; do not invent tools, filters, access or results. Bound searches to the requested question and report material truncation.
 

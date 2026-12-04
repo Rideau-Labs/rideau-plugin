@@ -28,11 +28,11 @@ Use `{{slot}}` values from the user's request and existing context. Omit absent 
 
 Tell the user what mattered in the identified hearing and show the evidence.
 
-## Identify the event and coverage
+## Identify the event
 
 Resolve the committee or event, legislature, date and requested period using available calendar/live tools. Disambiguate repeated meetings. Read available summary and transcript material; use whole-transcript delivery where supported when the question needs full coverage.
 
-For a live event, state the snapshot time and transcript coverage through the latest available segment. A quiet interval may be transcription lag; absence of new text does not establish adjournment. For a completed event, do not describe a partial record as a complete account.
+For a live event, state the snapshot time and how far the transcript runs. A quiet interval may be transcription lag; absence of new text does not establish adjournment. For a completed event, do not describe a partial record as a complete account.
 
 ## Extract the important moments
 
@@ -44,15 +44,15 @@ Use timestamped or otherwise supported moment links. If the tool provides no mom
 
 ## Deliver
 
-Lead with the few developments that matter, then supporting moments and implications. State unresolved questions and coverage gaps. For “what have I missed?”, honour the supplied start point; do not assume a personal read history.
+Lead with the few developments that matter, then supporting moments and implications. State unresolved questions, and anything you could not find as one plain clause each. For “what have I missed?”, honour the supplied start point; do not assume a personal read history.
 
 This interaction produces a snapshot. If the user requests recurring updates, use supported scheduling for periodic snapshots and explain its actual cadence and access. A routine does not establish continuous live observation. Saving evidence, changing watches or starting a Playbook requires the user's corresponding request.
 
 ## House rules
 
-Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a campaign workspace request lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
+Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a request to build or continue a Playbook lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
 
-Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish missing coverage, failed reads and no matches.
+Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish information that is not collected, a search that failed and a search with no matches.
 
 Use all supported jurisdictions unless the user explicitly narrows them. Inspect current tool schemas and available capabilities before calling tools; do not invent tools, filters, access or results. Bound searches to the requested question and report material truncation.
 

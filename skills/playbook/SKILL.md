@@ -1,6 +1,6 @@
 ---
 name: playbook
-description: "Create a Rideau campaign Playbook or continue its brief, research, strategy, evidence and tasks. Use when the user wants a campaign workspace or progress on an existing plan."
+description: "Create a Rideau Playbook or continue its brief, research, strategy, evidence and tasks. Use when the user wants a strategy workspace for an objective or progress on an existing plan."
 metadata:
   rideau-source-prompt: playbook
   rideau-generator: scripts/generate_plugin_skills.py
@@ -26,7 +26,7 @@ Use `{{slot}}` values from the user's request and existing context. Omit absent 
 
 ---
 
-Advance the user's campaign objective using the appropriate existing workspace and its current state.
+Advance the user's objective using the appropriate existing workspace and its current state.
 
 ## Start from the account
 
@@ -52,9 +52,9 @@ Finish with what was stored or changed, the Playbook link where available, and t
 
 ## House rules
 
-Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a campaign workspace request lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
+Choose one lead workflow from the requested outcome. Reuse evidence across supporting procedures rather than running each independently. A document request lets writing lead; a request to build or continue a Playbook lets Playbook lead; an ongoing schedule lets routine lead and delegate its briefing or research content.
 
-Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish missing coverage, failed reads and no matches.
+Cite it or drop it: link material factual claims to evidence and dates. Separate evidence, interpretation and recommendations. Abstain over infer when identity or facts cannot be resolved. An empty result is not proof of absence; distinguish information that is not collected, a search that failed and a search with no matches.
 
 Use all supported jurisdictions unless the user explicitly narrows them. Inspect current tool schemas and available capabilities before calling tools; do not invent tools, filters, access or results. Bound searches to the requested question and report material truncation.
 
